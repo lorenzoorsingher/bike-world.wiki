@@ -5,3 +5,5 @@ Team members:
 * Casagranda Giacomo      https://github.com/21Gix
 * Ferrari Eugenio         
 * Orsingher Lorenzo       https://github.com/lorenzoorsingher
+
+Link to the Sprint Backlog Google Spreadsheet: https://docs.google.com/spreadsheets/d/1AqAvLjoWQh8VE2SLGrKlyVzuDLFIrK70NV1nEZZsTUg/edit?usp=sharing
