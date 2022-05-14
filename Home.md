@@ -7,3 +7,5 @@ Team members:
 * Orsingher Lorenzo       https://github.com/lorenzoorsingher
 
 Link to the Sprint Backlog Google Spreadsheet: https://docs.google.com/spreadsheets/d/1AqAvLjoWQh8VE2SLGrKlyVzuDLFIrK70NV1nEZZsTUg/edit?usp=sharing
+
+API Documentation: https://bikeworld.docs.apiary.io/#
