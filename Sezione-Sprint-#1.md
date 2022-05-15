@@ -1,0 +1,16 @@
+## GOAL
+L’obiettivo di questo primo sprint di sviluppo è quello di riuscire a fornire una prima versione della nostra applicazione all’utente. In particolare verranno implementate le funzioni che permetteranno all’utente di potersi registrare al web service, effettuare il login una volta creato il proprio account e fare il logout per evitare che qualcuno altro possa utilizzare il suo account. Oltre a queste funzionalità molto generali dovrà essere possibile visualizzare, anche filtrando in base ad alcune voci come zona, disponibilità di biciclette o tipologia, i vari punti di noleggio. In questa sezione il gestore del punto di noleggio, attraverso il suo account specifico, dovrà poter gestire i vari punti di noleggio, aggiungendone, rimuovendone o modificando alcune loro voci. L’utente del nostro web server dovrà inoltre poter effettuare e gestire le sue prenotazioni, operazioni che saranno consentite anche al gestore del punto di noleggio, il quale avrà anche a disposizione una parte del sito per la gestione delle biciclette.
+
+## SPRINT PLANNING
+Commentare aspetti rilevanti del meeting
+Sprint Backlog Google Spreadsheet:
+https://docs.google.com/spreadsheets/d/1AqAvLjoWQh8VE2SLGrKlyVzuDLFIrK70NV1nEZZsTUg/edit?usp=sharing
+
+## TEST CASES
+
+## SPRINT REVIEW
+
+
+## PRODUCT BACKLOG REFINEMENT
+
+## SPRINT RETROSPECTIVE
