@@ -12,4 +12,5 @@ L’obiettivo del progetto è quello di sviluppare un servizio online completo c
 
 ## LINKS
 Sprint Backlog Google Spreadsheet: https://docs.google.com/spreadsheets/d/1AqAvLjoWQh8VE2SLGrKlyVzuDLFIrK70NV1nEZZsTUg/edit?usp=sharing
+
 Apiary: https://bikeworld.docs.apiary.io/#
