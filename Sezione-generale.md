@@ -12,7 +12,7 @@ Bike: branch generato dal RentalPoint branch e usato per committare la sezione r
 Sempre per quanto riguarda la strategia di branching adottata è stato scelto settimanalmente di effettuare un merge tra tutti i vari branch in modo da poter avere una versione comune da sviluppare ma soprattutto per la necessità di implementare nuove funzionalità, le quali spesso richiedono feature implementate in branch diversi.
 
 ## PRODUCT BACKLOG
-https://drive.google.com/file/d/1HLG5JMZcH5U48iIsuiUrf7wam3zh1o3W/view?usp=sharing
+https://docs.google.com/document/d/1yTi9lqSaZwtDKmLL31VpE6x_tPmDZD8C/edit?usp=sharing&ouid=104854423551986364931&rtpof=true&sd=true
 
 ## DEFINIZIONE DI DONE
 Come gruppo è stato deciso di fornire la seguente definizione di Done: la versione dell’applicazione sviluppata dovrà essere innanzitutto funzionante, ovvero tutte le funzionalità riportate dovranno funzionare correttamente senza alcuna tipologia di bug o impossibilità di essere eseguite.
