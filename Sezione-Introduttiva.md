@@ -1,7 +1,10 @@
 ## TEAM MEMBERS:
 Carlin Nicola            209277    nicola.carlin-1@studenti.unitn.it        https://github.com/nicolacarlin
+
 Casagranda Giacomo       214010    giacomo.casagranda@studenti.unitn.it     https://github.com/21Gix
+
 Ferrari Eugenio          209276    eugenio.ferrari-1@studenti.unitn.it      https://github.com/eugenio24
+
 Orsingher Lorenzo        209733    lorenzo.orsingher@studenti.unitn.it      https://github.com/lorenzoorsingher
 
 ## PROJECT IDEA  
