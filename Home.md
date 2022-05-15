@@ -1,20 +1,16 @@
-## ORGANIZZAZIONE REPOSITORY
-La repository relativa al progetto World Bike da sviluppare, che si può trovare al link sopra specificato, è organizzata nel seguente modo. 
-Nella prima parte della repository, oltre al consueto file “READ.me” è possibile trovare le cartelle “BikeWorldServer” e “BikeWorldFrontEnd.” La prima è la cartella che contiene tutti i file necessari all’implementazione del back-end della nostra applicazione ed è sviluppata in node js. Al suo interno troviamo alcuni file di configurazione come “.env.example” e “package.json” oltre al file “index.js” che si occupa dell’avvio dell’applicazione. In aggiunta a questi file, all’interno della cartella “BikeWorldServer”, è presente la cartella “app”, la quale contiene l’insieme di tutti quei file e cartelle che andranno ad implementare il servizio da noi offerto. In particolare è importante notare la presenza del file “app.js”, la cartella “models”, la quale contiene i vari modelli di documenti che adotteremo nel database, la cartella “routes”, che contiene i file che implementano le API, e la cartella “tests”, usata per il testing delle API precedentemente implementate.
-Nella cartella “BikeWorldFrontEnd”, la quale invece implementa la parte relativa al front-end del web service e sfrutta il framework Angular, invece troviamo inizialmente numerosi file di configurazione e la cartella “src”, la quale contiene la vera e propria implementazione della User Interface relativa all’applicazione che si vuole realizzare. In “src” troviamo altri file necessari alla configurazione generale del front-end, la cartella “assets”, che contiene ad esempio il logo del nostro web service”, e la cartella “app”, la quale contiene tutti i vari componenti che andranno a realizzare la pagina web desiderata. In quest’ultima cartella è definito, attraverso l’insieme di file il cui nome inizia per “app”, il componente principale, il quale sarà costituito dalla composizione degli altri componenti, presenti ognuno nella propria cartella e definiti attraverso i file .ts, che contengono l’implementazione javascript delle funzioni e le interazioni con la parte server, e i file .html, che definiscono il template delle varie pagina.
+## TEAM MEMBERS:
+Carlin Nicola            209277    nicola.carlin-1@studenti.unitn.it        https://github.com/nicolacarlin
 
-## STRATEGIA DI BRANCHING
-Come strategia di branching per lo sviluppo del codice per l’implementazione del web service World Bike è stato scelto di usare una strategia GitFlow-like. Infatti, come gruppo, è stato scelto di creare un nuovo branch per ogni tipologia di feature implementata, e non user story, in quanto in quest’ultimo caso il numero di branch sarebbe diventato troppo elevato.
-In particolare, nella repository di github presente al link indicato in precedenza, si troveranno i seguenti branch:
-Master: il branch principale all’interno del quale sono stati effettuati i commit relativi alla struttura generale dell’applicazione e alla gestione dell’utente.
-RentalPoint: branch generato dal Master branch e nel quale sono stati fatti i commit relativi all’implementazione della sezione relativa ai punti di noleggio, sia per quanto riguarda le funzionalità lato utente che dal punto di vista del gestore del punto di noleggio
-Bike: branch generato dal RentalPoint branch e usato per committare la sezione relativa all’inserimento e alla gestione delle biciclette da parte del gestore del punto di noleggio.
-Sempre per quanto riguarda la strategia di branching adottata è stato scelto settimanalmente di effettuare un merge tra tutti i vari branch in modo da poter avere una versione comune da sviluppare ma soprattutto per la necessità di implementare nuove funzionalità, le quali spesso richiedono feature implementate in branch diversi.
+Casagranda Giacomo       214010    giacomo.casagranda@studenti.unitn.it     https://github.com/21Gix
 
-## PRODUCT BACKLOG
-https://drive.google.com/file/d/1HLG5JMZcH5U48iIsuiUrf7wam3zh1o3W/view?usp=sharing
+Ferrari Eugenio          209276    eugenio.ferrari-1@studenti.unitn.it      https://github.com/eugenio24
 
-## DEFINIZIONE DI DONE
-Come gruppo è stato deciso di fornire la seguente definizione di Done: la versione dell’applicazione sviluppata dovrà essere innanzitutto funzionante, ovvero tutte le funzionalità riportate dovranno funzionare correttamente senza alcuna tipologia di bug o impossibilità di essere eseguite.
-Da un punto di vista invece maggiormente tecnico e specializzato il codice dovrà essere adeguatamente commentato e documentato e dovranno essere forniti delle unit testing affinchè possa essere controllato il suo corretto funzionamento, sia ovviamente internamente dai vari componenti del team di sviluppo, che esternamente da altri che volessero adottare questo software.
-Inoltre il codice prodotto dovrà essere committato e fatto il merge tra i vari branch di sviluppo su Github
+Orsingher Lorenzo        209733    lorenzo.orsingher@studenti.unitn.it      https://github.com/lorenzoorsingher
+
+## PROJECT IDEA  
+L’obiettivo del progetto è quello di sviluppare un servizio online completo che permetta di immergersi nel mondo del ciclismo con la possibilità di scoprire nuovi itinerari ma anche prenotare delle biciclette per poter fare un’escursione. Il servizio online deve infatti permettere di visualizzare gli itinerari proposti, analizzando le caratteristiche come lunghezza, difficoltà e target ma anche visualizzando in anteprima il tracciato. Oltre a queste informazioni deve inoltre essere possibile avere informazioni sulla dislocazione dei vari punti di noleggio, sia quelli situati presso i negozi sia quelli automatici, per i quali è necessario effettuare il pagamento online. L’utente potrà poi effettuare la segnalazione di danni alle biciclette o fare delle recensioni sui percorsi svolti.                                                                                          Per questo servizio sarà fornito sia un web service che una client application.
+
+## LINKS
+Sprint Backlog Google Spreadsheet: https://docs.google.com/spreadsheets/d/1AqAvLjoWQh8VE2SLGrKlyVzuDLFIrK70NV1nEZZsTUg/edit?usp=sharing
+
+Apiary: https://bikeworld.docs.apiary.io/#
