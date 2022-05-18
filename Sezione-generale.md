@@ -10,6 +10,7 @@ Master: il branch principale all’interno del quale sono stati effettuati i com
 RentalPoint: branch generato dal Master branch e nel quale sono stati fatti i commit relativi all’implementazione della sezione relativa ai punti di noleggio, sia per quanto riguarda le funzionalità lato utente che dal punto di vista del gestore del punto di noleggio
 Bike: branch generato dal RentalPoint branch e usato per committare la sezione relativa all’inserimento e alla gestione delle biciclette da parte del gestore del punto di noleggio.
 Sempre per quanto riguarda la strategia di branching adottata è stato scelto settimanalmente di effettuare un merge tra tutti i vari branch in modo da poter avere una versione comune da sviluppare ma soprattutto per la necessità di implementare nuove funzionalità, le quali spesso richiedono feature implementate in branch diversi.
+Al termine dello sviluppo del primo sprint la strategia di branching verrà leggermente modificata. Nel branch master verrà infatti mantenuta la versione del codice del quale si è già fatta il deploy mentre le modifiche che si effettueranno saranno riportate, sempre mantenendo la strategia di branching descritta precedentemente, in un branch develop.
 
 ## PRODUCT BACKLOG
 https://docs.google.com/document/d/1yTi9lqSaZwtDKmLL31VpE6x_tPmDZD8C/edit?usp=sharing&ouid=104854423551986364931&rtpof=true&sd=true
