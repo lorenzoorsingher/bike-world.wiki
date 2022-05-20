@@ -18,8 +18,19 @@ https://docs.google.com/spreadsheets/d/1AqAvLjoWQh8VE2SLGrKlyVzuDLFIrK70NV1nEZZs
 Link allo spreadsheet dei test cases: https://docs.google.com/spreadsheets/d/1SyFWJL6JYfro2NZthnqKzX1kaoFwEj8i65SMj_W4o5M/edit?usp=sharing
 
 ## SPRINT REVIEW
-
+Lo sprint review è una parte molto importante relativa al processo di sviluppo del web service perchè permette di pianificare al meglio il rilascio della demo. Come definito inizialmente nello sprint planning meeting alla fase di rilascio dell'applicazione è stato dedicato l'ultimo giorno di sviluppo dello sprint in modo da poter sistemare eventuali errori o problemi che si verificheranno durante questa delicata fase.
+Nello sprint review è stata quindi programmato il rilascio della demo, secondo il seguente schema:
+* Prima del deploy della demo verranno eseguiti dei test cases manualmente in locale, seguendo il template "Test Cases" richiesto. Questa prima fase di testing servirà per poter identificare la maggior parte di errori e bug da sistemare prima del rilascio della demo.
+* Una volta eseguita questa prima fase verrà fatto il deploy della demo che verrà rilasciata in modo che il web service offerto possa risultare accessibile su Internet da tutti coloro che vorranno utilizzare il servizio proposto
+* Successivamente al deploy dell'applicazione verranno rieseguiti manualmente i test cases precedentemente fatti in modo da accertarsi che non esistano dipendenze locali e che la demo rilasciata funzioni correttamente anche sul web.
 
 ## PRODUCT BACKLOG REFINEMENT
 
 ## SPRINT RETROSPECTIVE
+Lo sprint retrospective tenuto a conclusione * di questo primo sprint ha in generale sottolineato la bontà sia di quanto definito nello sprint planning meeting iniziale quanto del processo di sviluppo del web service da parte del team.
+Per quanto riguarda quello che era stato deciso nello sprint planning iniziale sono stati molti gli aspetti che hanno riscontrato un parere positivo all'interno del team mentre solamente in alcuni casi sono stati trovate criticità. Di seguito verranno riportate le considerazioni più importanti emerse dallo sprint retrospective:
+* La sistemazione dello sprint backlog con l'aggiunta di alcune user stories ha portato a completare le funzionalità del programma, che altrimenti sarebbe stato rilasciato in una versione non completa rispetto a quanto definito nella project idea e nel goal dello sprint
+* Per quanto riguarda la priorità assegnata si è notato come in alcuni casi sia stato meglio implementare alcune user stories invece di altre anche se questo non ha portato a nessun problema poichè tutte le funzionalità assegnate al primo sprint sono state effettivamente implementate
+* La suddivisione di task delle user stories è risultato generalmente corretto anche se in alcuni casi è stato necessario modificare alcuni task poichè non necessari per la struttura delle implementazioni dei vari metodi e delle funzionalità effettivamente adottata
+* Gli user points assegnati alle user stories e riportati nello spreadsheets sono stati in generale rispettati nelle fase di sviluppo, come dimostra la velocità del sviluppo del team molto simile a quella "ideale", calcolata mediamente in base al numero di user point giornalieri da completare, nonostante alcuni problemi emersi che hanno causato piccoli rallentamenti. In particolare è emerso come nei successivi sprint sia meglio considerare un numero di user points maggiore per quei task e di conseguenza user stories che richiedono l'interazione con API esterne, come ad esempio con quelle di Google Maps.
+* La strategia di branching adottata è stata giudicata positivamente poichè ha permesso lo sviluppo parallelo di diverse feature dell'applicazione, così come il fatto di proseguire nei successivi sprint in un branch develop, in modo da non modificare versioni stabili e funzionanti del web service che sono state rilasciate.
