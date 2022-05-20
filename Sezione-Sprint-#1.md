@@ -8,7 +8,7 @@ Sprint Backlog Google Spreadsheet:
 https://docs.google.com/spreadsheets/d/1AqAvLjoWQh8VE2SLGrKlyVzuDLFIrK70NV1nEZZsTUg/edit?usp=sharing
 
 ## TEST CASES
-
+Link allo spreadsheet dei test cases: https://docs.google.com/spreadsheets/d/1SyFWJL6JYfro2NZthnqKzX1kaoFwEj8i65SMj_W4o5M/edit?usp=sharing
 ## SPRINT REVIEW
 
 
