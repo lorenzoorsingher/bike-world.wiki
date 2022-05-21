@@ -14,6 +14,7 @@ L’obiettivo del progetto è quello di sviluppare un servizio online completo c
 Sprint Backlog Google Spreadsheet: https://docs.google.com/spreadsheets/d/1AqAvLjoWQh8VE2SLGrKlyVzuDLFIrK70NV1nEZZsTUg/edit?usp=sharing
 
 Apiary: https://bikeworld.docs.apiary.io/#
+
 Swagger route: /api/v1/api-docs
 
 Heroku: https://bike-world-ids.herokuapp.com/
