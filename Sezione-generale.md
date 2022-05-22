@@ -13,6 +13,7 @@ Sempre per quanto riguarda la strategia di branching adottata è stato scelto se
 Nella secondo settimana di sviluppo infatti sono stati introdotti alcuni nuovi branch: tra cui
 Booking: branch generato a partire dal branch Master, nel quale era stato fatto il merge con tutti gli altri branch precedentemente creati, ed utilizzato per la parte relativa allo sviluppo della sezione relativa alle prenotazioni
 GeneralFix: branch creato dal master branch per fixare alcune bug notati dopo l'esecuzione di test e simulazioni nell'utilizzo del web service
+ApiRefactoring: branch generato dal branch master per sistemare le API precedemente create applicando la jwt verification
 Al termine dello sviluppo del primo sprint la strategia di branching verrà leggermente modificata. Nel branch master verrà infatti mantenuta la versione del codice del quale si è già fatta il deploy mentre le modifiche che si effettueranno saranno riportate, sempre mantenendo la strategia di branching descritta precedentemente, in un branch develop.
 
 ## PRODUCT BACKLOG
