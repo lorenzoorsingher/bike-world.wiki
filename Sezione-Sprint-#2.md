@@ -11,6 +11,10 @@ Sprint Backlog Google Spreadsheet: https://docs.google.com/spreadsheets/d/1AqAvL
 Link allo spreadsheet dei test cases: https://docs.google.com/spreadsheets/d/1SyFWJL6JYfro2NZthnqKzX1kaoFwEj8i65SMj_W4o5M/edit#gid=1999118864
 
 ## SPRINT REVIEW
+Come per il primo sprint è stato dedicato del tempo allo sprint review, un meeting fondamentale per pianificare al meglio il rilascio della demo. Come accaduto nel primo sprint e come specificato nello sprint planning meeting anche in questo caso il rilascio dell'applicazione è stato fissato per l'ultimo giorno in modo da avere tempo per identificare eventuali errori o problemi che si potrebbero verificare durante questa fase molto delicata. Dato il successo ottenuto per il rilascio della prima versione dell'applicazione è stato deciso di applicare lo stesso schema, con qualche piccola variazione, anche per la seconda versione dell'applicazione, schema che per completezza viene riportato di seguito:
+* Prima del deploy della demo verranno eseguiti i test cases riportati nel documento "Test Cases" ed in particolare sfruttando l'implementazione realizzata tramite jest, senza doverli eseguire manualmente in locale come fatto nel primo sprint, a causa della mancanza di compotenze nello sviluppo del codice riguardante i test. Questa prima fase di testing servirà per poter identificare la maggior parte di errori e bug da sistemare prima del rilascio della demo definitiva.
+* Una volta eseguita questa prima fase verrà fatto il deploy della demo che verrà rilasciata in modo che il web service offerto possa risultare accessibile su Internet da tutti coloro che vorranno utilizzare il servizio proposto
+* Successivamente al deploy dell'applicazione verranno rieseguiti manualmente i test cases precedentemente fatti in modo da accertarsi che non esistano dipendenze locali e verificare che la demo rilasciata funzioni correttamente anche sul web.
 
 
 ## PRODUCT BACKLOG REFINEMENT
