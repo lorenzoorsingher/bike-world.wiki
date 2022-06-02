@@ -25,3 +25,4 @@ A differenza del primo sprint in cui nello sprint planning meeting iniziale era 
 * permettere agli utenti di visualizzare una preview dell'itinerario scelto attraverso google maps, in modo da aver una panoramica migliore del percorso che si andrà a fare
 
 ## SPRINT RETROSPECTIVE
+Lo sprint retrospective tenuto a conclusione del secondo e ultimo sprint ha evidenziato la bontà e la qualità nel lavoro svolto in entrambi gli sprint, portando a termine tutto quello che era stato prefissato inizialmente. In particolare, per quanto riguarda il secondo sprint, il team è riuscito a sviluppare tutte le user stories inserite nello spreadsheets. Di seguito, oltre a queste considerazioni generali, verranno riportate le considerazioni più significative emerse dallo sprint retrospective:
