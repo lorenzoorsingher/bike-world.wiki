@@ -15,6 +15,6 @@ Sprint Backlog Google Spreadsheet: https://docs.google.com/spreadsheets/d/1AqAvL
 
 Apiary: https://bikeworld.docs.apiary.io/#
 
-Swagger route: /api/v1/api-docs
+Swagger route: /api/api-docs (su swagger manca la documentazione relativa ad alcune API per problemi di incompatibilità con Apiary)
 
 Heroku: https://bike-world-ids.herokuapp.com/
