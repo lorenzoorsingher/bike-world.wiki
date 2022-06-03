@@ -4,6 +4,7 @@ Per quanto riguarda lo stack tecnologico utilizzato nello sviluppo dell'applicaz
 * Express.js: è un framework per applicazioni web node.js
 * Angular: il framework scelto per lo sviluppo del front-end dell'applicazione web
 * Node.js: utilizzato per lo sviluppo del web service
+
 Oltre a queste tecnologie, presenti nello stack Mean, è stato necessario utilizzarne altre per riuscire ad implementare l'applicazione con tutte le sue funzionalità. In particolare sono state utilizzate:
 * Google Maps API: usate per visualizzare la posizione dei vari punti di noleggio e dei punti di partenza dei vari itinerari. In questo caso non è stato possibile purtroppo ottenere le Google API Key in quanto richiedevano l'inserimento del metodo di pagamento e per questo è stata usata la versione development delle varie API
 * Github: è stato usato per la memorizzazione del codice, in modo da fornire collaborazione e versionamento
